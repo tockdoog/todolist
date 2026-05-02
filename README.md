@@ -15,7 +15,7 @@ Este proyecto fue desarrollado como práctica de backend para aplicar conceptos 
 
 # 📸 Preview
 
-> *(Agrega aquí una captura cuando tengas la UI terminada)*
+> 
 
 ```md
 ![preview](assets/preview.png)
@@ -199,7 +199,6 @@ GitHub:
 
 LinkedIn:
 
-> *(Agrega tu LinkedIn aquí si lo tienes)*
 
 ---
 
