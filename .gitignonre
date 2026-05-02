@@ -68,3 +68,16 @@ dist/
 # =========================
 *.tmp
 *.bak
+
+venv/
+__pycache__/
+*.pyc
+*.db
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+.env
+.DS_Store
+Thumbs.db
